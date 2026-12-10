@@ -1,7 +1,7 @@
 name: Update data
 on:
   schedule:
-    - cron: "*/15 * * * *"   # tiap 15 menit (UTC)
+    - cron: "17 * * * *"   # tiap 15 menit (UTC)
   workflow_dispatch:          # tombol "Run workflow" manual
 permissions:
   contents: write
